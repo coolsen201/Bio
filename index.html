@@ -1169,6 +1169,109 @@
             }
         }
         }
+
+        /* CommonNext Projects 3x2 Showcase */
+        .commonnext-section {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #ffffff 0%, #f4f7fb 100%);
+        }
+
+        .commonnext-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            margin-top: 45px;
+        }
+
+        .commonnext-card {
+            background: var(--white);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(15, 44, 89, 0.1);
+            border: 1px solid rgba(15, 44, 89, 0.08);
+            display: flex;
+            flex-direction: column;
+            transition: var(--transition);
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .commonnext-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 42px rgba(15, 44, 89, 0.16);
+        }
+
+        .commonnext-card-header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: var(--white);
+            padding: 18px 22px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .commonnext-card-header h3 {
+            font-size: 19px;
+            margin: 0;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .commonnext-badge {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            background: rgba(255, 255, 255, 0.18);
+            padding: 4px 10px;
+            border-radius: 20px;
+            white-space: nowrap;
+        }
+
+        .commonnext-card-body {
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            flex: 1;
+            gap: 14px;
+        }
+
+        .commonnext-card-body p {
+            font-size: 14.5px;
+            color: var(--text-light);
+            line-height: 1.65;
+            margin: 0;
+        }
+
+        .commonnext-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-top: auto;
+        }
+
+        .commonnext-card:hover .commonnext-link {
+            color: var(--accent);
+        }
+
+        @media (max-width: 992px) {
+            .commonnext-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 640px) {
+            .commonnext-grid {
+                grid-template-columns: 1fr;
+            }
+        }
     </style>
     <!-- Vercel Web Analytics -->
     <script defer src="/_vercel/insights/script.js"></script>
@@ -1192,6 +1295,7 @@
                     <li><a href="#home">Home</a></li>
                     <li><a href="#about">About</a></li>
                     <li><a href="#experience">Leadership Journey</a></li>
+                    <li><a href="#commonnext-projects">CommonNext</a></li>
                     <li><a href="#tech-stack">Tech Stack</a></li>
                     <li><a href="#it-journey">IT Journey</a></li>
                     <li><a href="#visual">Visual Showcase</a></li>
@@ -1577,6 +1681,94 @@
             </div>
 
 
+        </div>
+    </section>
+
+    <!-- CommonNext Projects Section (3x2 Grid) -->
+    <section id="commonnext-projects" class="commonnext-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>CommonNext Live Product Ecosystem</h2>
+                <div class="section-subtitle">
+                    Six live AI, SaaS, commerce, and cloud-testing platforms architected and launched under
+                    <a href="https://www.commonnext.in/" target="_blank" rel="noopener noreferrer"
+                        style="color: var(--primary); font-weight: 700; text-decoration: underline;">CommonNext LLP</a>
+                </div>
+            </div>
+
+            <div class="commonnext-grid">
+                <!-- Card 1 -->
+                <a href="https://whatsup.asili247.com/" target="_blank" rel="noopener noreferrer" class="commonnext-card">
+                    <div class="commonnext-card-header">
+                        <h3><i class="fab fa-whatsapp"></i> WhatsUp.Asili247</h3>
+                        <span class="commonnext-badge">AI Bot SaaS</span>
+                    </div>
+                    <div class="commonnext-card-body">
+                        <p>Multi-tenant autonomous WhatsApp bot SaaS enabling instant business automation, AI-powered customer support, order workflows, and real-time engagement at scale.</p>
+                        <span class="commonnext-link">Visit whatsup.asili247.com <i class="fas fa-external-link-alt"></i></span>
+                    </div>
+                </a>
+
+                <!-- Card 2 -->
+                <a href="https://aicalling.asili247.com/" target="_blank" rel="noopener noreferrer" class="commonnext-card">
+                    <div class="commonnext-card-header">
+                        <h3><i class="fas fa-phone-volume"></i> AICalling.Asili247</h3>
+                        <span class="commonnext-badge">Voice AI</span>
+                    </div>
+                    <div class="commonnext-card-body">
+                        <p>AI voice telephony agent platform automating inbound and outbound calls, lead qualification, appointment scheduling, and multi-language voice interactions.</p>
+                        <span class="commonnext-link">Visit aicalling.asili247.com <i class="fas fa-external-link-alt"></i></span>
+                    </div>
+                </a>
+
+                <!-- Card 3 -->
+                <a href="https://www.247shop.co.in/" target="_blank" rel="noopener noreferrer" class="commonnext-card">
+                    <div class="commonnext-card-header">
+                        <h3><i class="fas fa-shopping-bag"></i> 247Shop.co.in</h3>
+                        <span class="commonnext-badge">E-Commerce</span>
+                    </div>
+                    <div class="commonnext-card-body">
+                        <p>Hyperlocal multi-vendor commerce and real-time dispatch engine connecting neighborhood stores with automated checkout, inventory sync, and fast delivery.</p>
+                        <span class="commonnext-link">Visit 247shop.co.in <i class="fas fa-external-link-alt"></i></span>
+                    </div>
+                </a>
+
+                <!-- Card 4 -->
+                <a href="https://nammalocal.in/" target="_blank" rel="noopener noreferrer" class="commonnext-card">
+                    <div class="commonnext-card-header">
+                        <h3><i class="fas fa-map-marked-alt"></i> NammaLocal.in</h3>
+                        <span class="commonnext-badge">Hyperlocal</span>
+                    </div>
+                    <div class="commonnext-card-body">
+                        <p>Real-time neighborhood retail and pharmacy inventory search platform helping local shoppers discover verified nearby stock and store availability instantly.</p>
+                        <span class="commonnext-link">Visit nammalocal.in <i class="fas fa-external-link-alt"></i></span>
+                    </div>
+                </a>
+
+                <!-- Card 5 -->
+                <a href="https://www.asili247.com/" target="_blank" rel="noopener noreferrer" class="commonnext-card">
+                    <div class="commonnext-card-header">
+                        <h3><i class="fas fa-search"></i> Asili247.com</h3>
+                        <span class="commonnext-badge">Discovery</span>
+                    </div>
+                    <div class="commonnext-card-body">
+                        <p>Search engine and curated discovery portal unifying local businesses, digital services, and AI-assisted discovery across consumer and enterprise verticals.</p>
+                        <span class="commonnext-link">Visit asili247.com <i class="fas fa-external-link-alt"></i></span>
+                    </div>
+                </a>
+
+                <!-- Card 6 -->
+                <a href="https://asilimobilefarm-production.up.railway.app/" target="_blank" rel="noopener noreferrer" class="commonnext-card">
+                    <div class="commonnext-card-header">
+                        <h3><i class="fas fa-mobile-alt"></i> Asili Mobile Farm</h3>
+                        <span class="commonnext-badge">Cloud Lab</span>
+                    </div>
+                    <div class="commonnext-card-body">
+                        <p>Cloud device lab for Mobile and Smart TVs (Android TV, Samsung Tizen, LG webOS) enabling remote debugging, automated QA testing, and real-device streaming.</p>
+                        <span class="commonnext-link">Visit Asili Mobile Farm <i class="fas fa-external-link-alt"></i></span>
+                    </div>
+                </a>
+            </div>
         </div>
     </section>
 
