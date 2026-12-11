@@ -1170,95 +1170,238 @@
         }
         }
 
-        /* CommonNext Projects 3x2 Showcase */
+        /* CommonNext Ventures Showcase (cloned from commonnext.in) */
         .commonnext-section {
             padding: 80px 0;
-            background: linear-gradient(135deg, #ffffff 0%, #f4f7fb 100%);
+            background: linear-gradient(180deg, #061b3a 0%, #09254f 50%, #061b3a 100%);
+            color: #ffffff;
+        }
+
+        .commonnext-section .section-title h2 {
+            color: #ffffff;
+        }
+
+        .commonnext-section .section-subtitle {
+            color: #cbd5e1;
+        }
+
+        .cn-filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 28px;
+        }
+
+        .cn-filter-btn {
+            background: rgba(255, 255, 255, 0.06);
+            color: #cbd5e1;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            padding: 9px 18px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+
+        .cn-filter-btn:hover {
+            background: rgba(255, 255, 255, 0.14);
+            color: #ffffff;
+        }
+
+        .cn-filter-btn.active {
+            background: #facc15;
+            color: #061b3a;
+            border-color: #facc15;
         }
 
         .commonnext-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
             gap: 28px;
-            margin-top: 45px;
+            margin-top: 40px;
         }
 
-        .commonnext-card {
-            background: var(--white);
-            border-radius: 16px;
+        .cn-card {
+            background: #0c274e;
+            border-radius: 18px;
             overflow: hidden;
-            box-shadow: 0 10px 30px rgba(15, 44, 89, 0.1);
-            border: 1px solid rgba(15, 44, 89, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
             display: flex;
             flex-direction: column;
-            transition: var(--transition);
+            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
             text-decoration: none;
-            color: inherit;
+            color: #ffffff;
         }
 
-        .commonnext-card:hover {
+        .cn-card:hover {
             transform: translateY(-6px);
-            box-shadow: 0 18px 42px rgba(15, 44, 89, 0.16);
+            border-color: rgba(250, 204, 21, 0.45);
+            box-shadow: 0 24px 50px rgba(0, 0, 0, 0.5);
         }
 
-        .commonnext-card-header {
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            color: var(--white);
-            padding: 18px 22px;
+        .cn-browser-bar {
+            background: #07162e;
+            padding: 10px 14px;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 12px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
         }
 
-        .commonnext-card-header h3 {
-            font-size: 19px;
-            margin: 0;
-            font-weight: 700;
+        .cn-dots {
             display: flex;
-            align-items: center;
-            gap: 10px;
+            gap: 6px;
         }
 
-        .commonnext-badge {
+        .cn-dot {
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        .cn-dot.r { background: #ef4444; }
+        .cn-dot.y { background: #eab308; }
+        .cn-dot.g { background: #22c55e; }
+
+        .cn-domain-pill {
+            background: rgba(255, 255, 255, 0.08);
+            color: #cbd5e1;
             font-size: 11px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.6px;
-            background: rgba(255, 255, 255, 0.18);
-            padding: 4px 10px;
-            border-radius: 20px;
+            padding: 3px 12px;
+            border-radius: 999px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            max-width: 70%;
+            overflow: hidden;
+            text-overflow: ellipsis;
             white-space: nowrap;
         }
 
-        .commonnext-card-body {
-            padding: 22px;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            flex: 1;
-            gap: 14px;
+        .cn-preview {
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            background: #ffffff;
+            overflow: hidden;
         }
 
-        .commonnext-card-body p {
-            font-size: 14.5px;
-            color: var(--text-light);
-            line-height: 1.65;
+        .cn-preview img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
+            display: block;
+            transition: transform 0.4s ease;
+        }
+
+        .cn-card:hover .cn-preview img {
+            transform: scale(1.03);
+        }
+
+        .cn-body {
+            padding: 20px 22px 22px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            gap: 12px;
+        }
+
+        .cn-meta-row {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .cn-tag {
+            font-size: 10.5px;
+            text-transform: uppercase;
+            letter-spacing: 0.7px;
+            color: #7dd3fc;
+            font-weight: 700;
+            margin-bottom: 2px;
+        }
+
+        .cn-title {
+            font-size: 18px;
+            font-weight: 800;
+            color: #ffffff;
             margin: 0;
         }
 
-        .commonnext-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            font-size: 14px;
+        .cn-badge {
+            font-size: 10.5px;
             font-weight: 700;
-            color: var(--primary);
-            margin-top: auto;
+            text-transform: uppercase;
+            padding: 4px 10px;
+            border-radius: 999px;
+            white-space: nowrap;
+            border: 1px solid rgba(52, 211, 153, 0.35);
+            background: rgba(16, 185, 129, 0.14);
+            color: #6ee7b7;
         }
 
-        .commonnext-card:hover .commonnext-link {
-            color: var(--accent);
+        .cn-badge.amber { border-color: rgba(251, 191, 36, 0.35); background: rgba(245, 158, 11, 0.14); color: #fcd34d; }
+        .cn-badge.cyan { border-color: rgba(34, 211, 238, 0.35); background: rgba(6, 182, 212, 0.14); color: #67e8f9; }
+        .cn-badge.rose { border-color: rgba(251, 113, 133, 0.35); background: rgba(244, 63, 94, 0.14); color: #fda4af; }
+        .cn-badge.indigo { border-color: rgba(129, 140, 248, 0.35); background: rgba(99, 102, 241, 0.14); color: #a5b4fc; }
+
+        .cn-desc {
+            font-size: 13.5px;
+            color: #cbd5e1;
+            line-height: 1.55;
+            margin: 0;
+        }
+
+        .cn-features {
+            list-style: none;
+            padding: 0;
+            margin: 2px 0 6px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .cn-features li {
+            font-size: 12.5px;
+            color: #94a3b8;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .cn-features li i {
+            color: #34d399;
+            font-size: 12px;
+        }
+
+        .cn-launch-btn {
+            margin-top: auto;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            border-radius: 10px;
+            padding: 10px 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 0.7px;
+            text-transform: uppercase;
+            color: #ffffff;
+            transition: background 0.25s ease, border-color 0.25s ease;
+        }
+
+        .cn-card:hover .cn-launch-btn {
+            background: rgba(250, 204, 21, 0.14);
+            border-color: rgba(250, 204, 21, 0.5);
+            color: #fde047;
         }
 
         @media (max-width: 992px) {
@@ -1684,92 +1827,245 @@
         </div>
     </section>
 
-    <!-- CommonNext Projects Section (3x2 Grid) -->
+    <!-- CommonNext Ventures Showcase (Copied from commonnext.in) -->
     <section id="commonnext-projects" class="commonnext-section">
         <div class="container">
             <div class="section-title">
-                <h2>CommonNext Live Product Ecosystem</h2>
+                <h2>CommonNext Live Ventures</h2>
                 <div class="section-subtitle">
-                    Six live AI, SaaS, commerce, and cloud-testing platforms architected and launched under
+                    Live AI, Marketplace, Healthcare, and Cloud Testing platforms built under
                     <a href="https://www.commonnext.in/" target="_blank" rel="noopener noreferrer"
-                        style="color: var(--primary); font-weight: 700; text-decoration: underline;">CommonNext LLP</a>
+                        style="color: #facc15; font-weight: 700; text-decoration: underline;">CommonNext LLP</a>
                 </div>
             </div>
 
+            <div class="cn-filter-bar">
+                <button class="cn-filter-btn active" onclick="filterVentures('all', this)">All Ventures</button>
+                <button class="cn-filter-btn" onclick="filterVentures('marketplace', this)">Marketplace &amp; Commerce</button>
+                <button class="cn-filter-btn" onclick="filterVentures('ai', this)">AI &amp; Automation</button>
+                <button class="cn-filter-btn" onclick="filterVentures('health', this)">Health &amp; Care</button>
+                <button class="cn-filter-btn" onclick="filterVentures('infra', this)">Engineering &amp; Infra</button>
+            </div>
+
             <div class="commonnext-grid">
-                <!-- Card 1 -->
-                <a href="https://whatsup.asili247.com/" target="_blank" rel="noopener noreferrer" class="commonnext-card">
-                    <div class="commonnext-card-header">
-                        <h3><i class="fab fa-whatsapp"></i> WhatsUp.Asili247</h3>
-                        <span class="commonnext-badge">AI Bot SaaS</span>
+                <!-- 1. 247Shop.co.in -->
+                <a href="https://www.247shop.co.in" target="_blank" rel="noopener noreferrer" class="cn-card" data-cat="marketplace">
+                    <div class="cn-browser-bar">
+                        <div class="cn-dots"><span class="cn-dot r"></span><span class="cn-dot y"></span><span class="cn-dot g"></span></div>
+                        <span class="cn-domain-pill"><i class="fas fa-lock"></i> www.247shop.co.in</span>
+                        <i class="fas fa-external-link-alt" style="font-size:11px; color:#94a3b8;"></i>
                     </div>
-                    <div class="commonnext-card-body">
-                        <p>Multi-tenant autonomous WhatsApp bot SaaS enabling instant business automation, AI-powered customer support, order workflows, and real-time engagement at scale.</p>
-                        <span class="commonnext-link">Visit whatsup.asili247.com <i class="fas fa-external-link-alt"></i></span>
-                    </div>
-                </a>
-
-                <!-- Card 2 -->
-                <a href="https://aicalling.asili247.com/" target="_blank" rel="noopener noreferrer" class="commonnext-card">
-                    <div class="commonnext-card-header">
-                        <h3><i class="fas fa-phone-volume"></i> AICalling.Asili247</h3>
-                        <span class="commonnext-badge">Voice AI</span>
-                    </div>
-                    <div class="commonnext-card-body">
-                        <p>AI voice telephony agent platform automating inbound and outbound calls, lead qualification, appointment scheduling, and multi-language voice interactions.</p>
-                        <span class="commonnext-link">Visit aicalling.asili247.com <i class="fas fa-external-link-alt"></i></span>
-                    </div>
-                </a>
-
-                <!-- Card 3 -->
-                <a href="https://www.247shop.co.in/" target="_blank" rel="noopener noreferrer" class="commonnext-card">
-                    <div class="commonnext-card-header">
-                        <h3><i class="fas fa-shopping-bag"></i> 247Shop.co.in</h3>
-                        <span class="commonnext-badge">E-Commerce</span>
-                    </div>
-                    <div class="commonnext-card-body">
-                        <p>Hyperlocal multi-vendor commerce and real-time dispatch engine connecting neighborhood stores with automated checkout, inventory sync, and fast delivery.</p>
-                        <span class="commonnext-link">Visit 247shop.co.in <i class="fas fa-external-link-alt"></i></span>
+                    <div class="cn-preview"><img src="assets/images/ventures/247shop.png" alt="247Shop.co.in"></div>
+                    <div class="cn-body">
+                        <div class="cn-meta-row">
+                            <div>
+                                <div class="cn-tag">Hyperlocal Commerce Ecosystem</div>
+                                <h3 class="cn-title">247Shop.co.in</h3>
+                            </div>
+                            <span class="cn-badge">Live Marketplace</span>
+                        </div>
+                        <p class="cn-desc">India's neighborhood multi-vendor marketplace connecting community shops, buyers, sellers, and local delivery fleets with live tracking and unified checkout.</p>
+                        <ul class="cn-features">
+                            <li><i class="far fa-check-circle"></i> Local Merchant Storefronts</li>
+                            <li><i class="far fa-check-circle"></i> Unified Instant Checkout</li>
+                            <li><i class="far fa-check-circle"></i> Live Order &amp; Rider Tracking</li>
+                        </ul>
+                        <div class="cn-launch-btn"><span>Launch Platform</span><i class="fas fa-arrow-up-right-from-square"></i></div>
                     </div>
                 </a>
 
-                <!-- Card 4 -->
-                <a href="https://nammalocal.in/" target="_blank" rel="noopener noreferrer" class="commonnext-card">
-                    <div class="commonnext-card-header">
-                        <h3><i class="fas fa-map-marked-alt"></i> NammaLocal.in</h3>
-                        <span class="commonnext-badge">Hyperlocal</span>
+                <!-- 2. Asili247.com -->
+                <a href="https://www.asili247.com" target="_blank" rel="noopener noreferrer" class="cn-card" data-cat="marketplace">
+                    <div class="cn-browser-bar">
+                        <div class="cn-dots"><span class="cn-dot r"></span><span class="cn-dot y"></span><span class="cn-dot g"></span></div>
+                        <span class="cn-domain-pill"><i class="fas fa-lock"></i> www.asili247.com</span>
+                        <i class="fas fa-external-link-alt" style="font-size:11px; color:#94a3b8;"></i>
                     </div>
-                    <div class="commonnext-card-body">
-                        <p>Real-time neighborhood retail and pharmacy inventory search platform helping local shoppers discover verified nearby stock and store availability instantly.</p>
-                        <span class="commonnext-link">Visit nammalocal.in <i class="fas fa-external-link-alt"></i></span>
+                    <div class="cn-preview"><img src="assets/images/ventures/asili247.png" alt="Asili247.com"></div>
+                    <div class="cn-body">
+                        <div class="cn-meta-row">
+                            <div>
+                                <div class="cn-tag">Web Search &amp; Discovery</div>
+                                <h3 class="cn-title">Asili247.com</h3>
+                            </div>
+                            <span class="cn-badge amber">Search Engine</span>
+                        </div>
+                        <p class="cn-desc">Search the web and find what matters. Comprehensive web search engine, curated categories, and cross-border trade discovery portal.</p>
+                        <ul class="cn-features">
+                            <li><i class="far fa-check-circle"></i> Web Search &amp; Indexing</li>
+                            <li><i class="far fa-check-circle"></i> Fast Multi-Category Discovery</li>
+                            <li><i class="far fa-check-circle"></i> Global Portal Access</li>
+                        </ul>
+                        <div class="cn-launch-btn"><span>Launch Platform</span><i class="fas fa-arrow-up-right-from-square"></i></div>
                     </div>
                 </a>
 
-                <!-- Card 5 -->
-                <a href="https://www.asili247.com/" target="_blank" rel="noopener noreferrer" class="commonnext-card">
-                    <div class="commonnext-card-header">
-                        <h3><i class="fas fa-search"></i> Asili247.com</h3>
-                        <span class="commonnext-badge">Discovery</span>
+                <!-- 3. NammaLocal.in -->
+                <a href="https://nammalocal.in/" target="_blank" rel="noopener noreferrer" class="cn-card" data-cat="marketplace">
+                    <div class="cn-browser-bar">
+                        <div class="cn-dots"><span class="cn-dot r"></span><span class="cn-dot y"></span><span class="cn-dot g"></span></div>
+                        <span class="cn-domain-pill"><i class="fas fa-lock"></i> nammalocal.in</span>
+                        <i class="fas fa-external-link-alt" style="font-size:11px; color:#94a3b8;"></i>
                     </div>
-                    <div class="commonnext-card-body">
-                        <p>Search engine and curated discovery portal unifying local businesses, digital services, and AI-assisted discovery across consumer and enterprise verticals.</p>
-                        <span class="commonnext-link">Visit asili247.com <i class="fas fa-external-link-alt"></i></span>
+                    <div class="cn-preview"><img src="assets/images/ventures/nammalocal.png" alt="NammaLocal.in"></div>
+                    <div class="cn-body">
+                        <div class="cn-meta-row">
+                            <div>
+                                <div class="cn-tag">Real-Time Local Inventory</div>
+                                <h3 class="cn-title">NammaLocal.in</h3>
+                            </div>
+                            <span class="cn-badge amber">Inventory Search</span>
+                        </div>
+                        <p class="cn-desc">Find local shop inventory instantly. Real-time search engine for product stock in community shops and pharmacies across Tamil Nadu.</p>
+                        <ul class="cn-features">
+                            <li><i class="far fa-check-circle"></i> Real-Time Shop Stock Search</li>
+                            <li><i class="far fa-check-circle"></i> Local Store Contact &amp; Chat</li>
+                            <li><i class="far fa-check-circle"></i> Community Retail Network</li>
+                        </ul>
+                        <div class="cn-launch-btn"><span>Launch Platform</span><i class="fas fa-arrow-up-right-from-square"></i></div>
                     </div>
                 </a>
 
-                <!-- Card 6 -->
-                <a href="https://asilimobilefarm-production.up.railway.app/" target="_blank" rel="noopener noreferrer" class="commonnext-card">
-                    <div class="commonnext-card-header">
-                        <h3><i class="fas fa-mobile-alt"></i> Asili Mobile Farm</h3>
-                        <span class="commonnext-badge">Cloud Lab</span>
+                <!-- 4. AICalling.Asili247.com -->
+                <a href="https://aicalling.asili247.com/" target="_blank" rel="noopener noreferrer" class="cn-card" data-cat="ai">
+                    <div class="cn-browser-bar">
+                        <div class="cn-dots"><span class="cn-dot r"></span><span class="cn-dot y"></span><span class="cn-dot g"></span></div>
+                        <span class="cn-domain-pill"><i class="fas fa-lock"></i> aicalling.asili247.com</span>
+                        <i class="fas fa-external-link-alt" style="font-size:11px; color:#94a3b8;"></i>
                     </div>
-                    <div class="commonnext-card-body">
-                        <p>Cloud device lab for Mobile and Smart TVs (Android TV, Samsung Tizen, LG webOS) enabling remote debugging, automated QA testing, and real-device streaming.</p>
-                        <span class="commonnext-link">Visit Asili Mobile Farm <i class="fas fa-external-link-alt"></i></span>
+                    <div class="cn-preview"><img src="assets/images/ventures/aicalling.png" alt="AICalling.Asili247.com"></div>
+                    <div class="cn-body">
+                        <div class="cn-meta-row">
+                            <div>
+                                <div class="cn-tag">Conversational Telephony SaaS</div>
+                                <h3 class="cn-title">AICalling.Asili247.com</h3>
+                            </div>
+                            <span class="cn-badge cyan">Voice AI SaaS</span>
+                        </div>
+                        <p class="cn-desc">Multi-tenant AI voice calling SaaS platform for automated conversational voice agents, outbound outreach campaigns, and intelligent telephony workflows.</p>
+                        <ul class="cn-features">
+                            <li><i class="far fa-check-circle"></i> Ultra Low-Latency Voice AI</li>
+                            <li><i class="far fa-check-circle"></i> Automated Outbound Campaigns</li>
+                            <li><i class="far fa-check-circle"></i> Multi-Tenant Telephony SaaS</li>
+                        </ul>
+                        <div class="cn-launch-btn"><span>Launch Platform</span><i class="fas fa-arrow-up-right-from-square"></i></div>
+                    </div>
+                </a>
+
+                <!-- 5. WhatsUp.Asili247.com -->
+                <a href="https://whatsup.asili247.com/" target="_blank" rel="noopener noreferrer" class="cn-card" data-cat="ai">
+                    <div class="cn-browser-bar">
+                        <div class="cn-dots"><span class="cn-dot r"></span><span class="cn-dot y"></span><span class="cn-dot g"></span></div>
+                        <span class="cn-domain-pill"><i class="fas fa-lock"></i> whatsup.asili247.com</span>
+                        <i class="fas fa-external-link-alt" style="font-size:11px; color:#94a3b8;"></i>
+                    </div>
+                    <div class="cn-preview"><img src="assets/images/ventures/whatsup.png" alt="WhatsUp.Asili247.com"></div>
+                    <div class="cn-body">
+                        <div class="cn-meta-row">
+                            <div>
+                                <div class="cn-tag">Multi-Tenant WhatsApp Bots</div>
+                                <h3 class="cn-title">WhatsUp.Asili247.com</h3>
+                            </div>
+                            <span class="cn-badge">WhatsApp AI Bot</span>
+                        </div>
+                        <p class="cn-desc">Deploy self-operating AI Autonomous Bots on 1 single WhatsApp business number across multiple separate businesses with zero brand collision.</p>
+                        <ul class="cn-features">
+                            <li><i class="far fa-check-circle"></i> 1 Number, Multiple AI Bots</li>
+                            <li><i class="far fa-check-circle"></i> Zero Brand Collision Routing</li>
+                            <li><i class="far fa-check-circle"></i> Autonomous WhatsApp CRM</li>
+                        </ul>
+                        <div class="cn-launch-btn"><span>Launch Platform</span><i class="fas fa-arrow-up-right-from-square"></i></div>
+                    </div>
+                </a>
+
+                <!-- 6. MedAsili247.com -->
+                <a href="https://medasili247.com/" target="_blank" rel="noopener noreferrer" class="cn-card" data-cat="health">
+                    <div class="cn-browser-bar">
+                        <div class="cn-dots"><span class="cn-dot r"></span><span class="cn-dot y"></span><span class="cn-dot g"></span></div>
+                        <span class="cn-domain-pill"><i class="fas fa-lock"></i> medasili247.com</span>
+                        <i class="fas fa-external-link-alt" style="font-size:11px; color:#94a3b8;"></i>
+                    </div>
+                    <div class="cn-preview"><img src="assets/images/ventures/medasili.png" alt="MedAsili247.com"></div>
+                    <div class="cn-body">
+                        <div class="cn-meta-row">
+                            <div>
+                                <div class="cn-tag">Telemedicine &amp; Care Booking</div>
+                                <h3 class="cn-title">MedAsili247.com</h3>
+                            </div>
+                            <span class="cn-badge cyan">Healthcare Portal</span>
+                        </div>
+                        <p class="cn-desc">Comprehensive healthcare platform offering online doctor appointments, free medical consultations, specialist clinics, and digital health records.</p>
+                        <ul class="cn-features">
+                            <li><i class="far fa-check-circle"></i> Online Doctor Appointments</li>
+                            <li><i class="far fa-check-circle"></i> Specialist Consultations</li>
+                            <li><i class="far fa-check-circle"></i> 24/7 Health Support Portal</li>
+                        </ul>
+                        <div class="cn-launch-btn"><span>Launch Platform</span><i class="fas fa-arrow-up-right-from-square"></i></div>
+                    </div>
+                </a>
+
+                <!-- 7. Maa In Home Advertisement -->
+                <a href="https://maa-advertisement.vercel.app/" target="_blank" rel="noopener noreferrer" class="cn-card" data-cat="health">
+                    <div class="cn-browser-bar">
+                        <div class="cn-dots"><span class="cn-dot r"></span><span class="cn-dot y"></span><span class="cn-dot g"></span></div>
+                        <span class="cn-domain-pill"><i class="fas fa-lock"></i> maa-advertisement.vercel.app</span>
+                        <i class="fas fa-external-link-alt" style="font-size:11px; color:#94a3b8;"></i>
+                    </div>
+                    <div class="cn-preview"><img src="assets/images/ventures/maahome.png" alt="Maa In Home Advertisement"></div>
+                    <div class="cn-body">
+                        <div class="cn-meta-row">
+                            <div>
+                                <div class="cn-tag">Elder Care &amp; Media Portal</div>
+                                <h3 class="cn-title">Maa In Home Advertisement</h3>
+                            </div>
+                            <span class="cn-badge rose">Care &amp; Media</span>
+                        </div>
+                        <p class="cn-desc">Dedicated digital advertisement and video campaign management platform for Maa In Home assisted living, elder healthcare, and caregiver services.</p>
+                        <ul class="cn-features">
+                            <li><i class="far fa-check-circle"></i> Assisted Living Campaign Hub</li>
+                            <li><i class="far fa-check-circle"></i> Digital Video Showcase</li>
+                            <li><i class="far fa-check-circle"></i> Caregiver Outreach Engine</li>
+                        </ul>
+                        <div class="cn-launch-btn"><span>Launch Platform</span><i class="fas fa-arrow-up-right-from-square"></i></div>
+                    </div>
+                </a>
+
+                <!-- 8. Asili Mobile Farm -->
+                <a href="https://asilimobilefarm-production.up.railway.app/" target="_blank" rel="noopener noreferrer" class="cn-card" data-cat="infra">
+                    <div class="cn-browser-bar">
+                        <div class="cn-dots"><span class="cn-dot r"></span><span class="cn-dot y"></span><span class="cn-dot g"></span></div>
+                        <span class="cn-domain-pill"><i class="fas fa-lock"></i> asilimobilefarm.up.railway.app</span>
+                        <i class="fas fa-external-link-alt" style="font-size:11px; color:#94a3b8;"></i>
+                    </div>
+                    <div class="cn-preview"><img src="assets/images/ventures/mobilefarm.png" alt="Asili Mobile Farm"></div>
+                    <div class="cn-body">
+                        <div class="cn-meta-row">
+                            <div>
+                                <div class="cn-tag">Real Device Cloud Lab</div>
+                                <h3 class="cn-title">Asili Mobile Farm</h3>
+                            </div>
+                            <span class="cn-badge indigo">Device Cloud &amp; TV</span>
+                        </div>
+                        <p class="cn-desc">Real devices, real testing anywhere for Smart TVs &amp; mobile. Stream, remotely control, and automate real Android, iOS, Tizen, and webOS devices.</p>
+                        <ul class="cn-features">
+                            <li><i class="far fa-check-circle"></i> Real Android &amp; Smart TV Hardware</li>
+                            <li><i class="far fa-check-circle"></i> Remote Interactive Control</li>
+                            <li><i class="far fa-check-circle"></i> CI/CD Automation &amp; APK Install</li>
+                        </ul>
+                        <div class="cn-launch-btn"><span>Launch Platform</span><i class="fas fa-arrow-up-right-from-square"></i></div>
                     </div>
                 </a>
             </div>
         </div>
+        <script>
+            function filterVentures(cat, btn) {
+                document.querySelectorAll('.cn-filter-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                document.querySelectorAll('#commonnext-projects .cn-card').forEach(card => {
+                    card.style.display = (cat === 'all' || card.dataset.cat === cat) ? 'flex' : 'none';
+                });
+            }
+        </script>
     </section>
 
     <!-- Tech Stack Section -->
